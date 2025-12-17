@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "recipient": "Kouassi Brigitte",
+    "amount": "100.000",
+    "date": "17 octobre 2025",
+    "status": "validated",
+    "method": "Mobile Money"
+  },
+  {
+    "id": 2,
+    "recipient": "Koné Adama",
+    "amount": "50.000",
+    "date": "16 octobre 2025",
+    "status": "pending",
+    "method": "Virement bancaire"
+  },
+  {
+    "id": 3,
+    "recipient": "Traoré Fatou",
+    "amount": "75.500",
+    "date": "15 octobre 2025",
+    "status": "failed",
+    "method": "Mobile Money"
+  },
+  {
+    "id": 4,
+    "recipient": "Yao Emmanuel",
+    "amount": "200.000",
+    "date": "14 octobre 2025",
+    "status": "validated",
+    "method": "Carte bancaire"
+  },
+  {
+    "id": 5,
+    "recipient": "Diallo Aminata",
+    "amount": "125.000",
+    "date": "13 octobre 2025",
+    "status": "validated",
+    "method": "Mobile Money"
+  },
+  {
+    "id": 6,
+    "recipient": "Kouadio Jean",
+    "amount": "80.000",
+    "date": "12 octobre 2025",
+    "status": "pending",
+    "method": "Virement bancaire"
+  }
+]
